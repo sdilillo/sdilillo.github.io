@@ -18,3 +18,12 @@ nav_order: 1
 {% bibliography %}
 
 </div>
+
+## Theses
+
+- **The Geometry of Random Neural Networks**<br>
+  PhD thesis in Mathematics, University of Rome "Tor Vergata", 2026. Supervisor: Prof. Domenico Marinucci · [PDF](/assets/pdf/thesis-phd.pdf)
+- **Metodo di Stein e applicazioni al problema del change point detection**<br>
+  Master's thesis in Applied Mathematics, University of Rome "La Sapienza", 2023. Supervisor: Prof. Alessandra Faggionato · [PDF](/assets/pdf/thesis-master.pdf)
+- **Il modello epidemiologico SIR sulle reti complesse**<br>
+  Bachelor's thesis in Mathematics, University of Pisa, 2021. Supervisor: Dr. Fabio Durastante · [PDF](/assets/pdf/thesis-bachelor.pdf)

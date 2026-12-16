@@ -9,7 +9,7 @@ description: My bachelor and master notes
 
 These notes were prepared during my bachelor [UniPi](https://www.unipi.it) and master's studies [Sapienza](https://www.uniroma1.it) and are shared for informal educational purposes.
 
-After completing my Bachelor's degree in Mathematics at the University of Pisa, I am currently pursuing my Master's degree at Sapienza University of Rome. I continue to use this website as a repository for my notes, in case they might be useful to someone.
+I keep them here in case they are useful to someone.
 
 ## Geometry (Linear Algebra)
 

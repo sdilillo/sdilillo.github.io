@@ -1,0 +1,22 @@
+# Badge colors taken from each venue's own branding (checked 2026-12-16):
+# - AAP: yellow of the journal cover
+# - SIMODS: SIAM logo teal
+# - EJN: blue of the European Journal of Neurology masthead
+# - arXiv: red of the arXiv.org logo
+
+AAP:
+  url: https://imstat.org/journals-and-publications/annals-of-applied-probability/
+  color: "#ffc20f"
+  text_color: "#1c1a17"
+
+SIMODS:
+  url: https://www.siam.org/publications/siam-journals/siam-journal-on-mathematics-of-data-science/
+  color: "#00aca0"
+
+EJN:
+  url: https://onlinelibrary.wiley.com/journal/14681331
+  color: "#0b72b6"
+
+arXiv:
+  url: https://arxiv.org/
+  color: "#b31b1b"
